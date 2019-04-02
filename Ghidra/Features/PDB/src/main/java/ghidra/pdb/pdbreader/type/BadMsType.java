@@ -18,8 +18,6 @@ package ghidra.pdb.pdbreader.type;
 import ghidra.pdb.pdbreader.AbstractPdb;
 
 /**
- * This class extends {@link AbstractMsType}.
- * <P>
  * Important: This is not a real type.  This "Bad" type takes the place of a type that has
  *  encountered a parsing issue vis-a-vis a PdbException.
  */
