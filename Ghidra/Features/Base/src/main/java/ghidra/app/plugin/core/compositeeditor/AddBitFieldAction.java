@@ -23,6 +23,7 @@ import javax.swing.SwingUtilities;
 
 import docking.ActionContext;
 import docking.DockingWindowManager;
+import ghidra.program.model.data.Structure;
 import ghidra.util.exception.AssertException;
 
 /**
@@ -76,7 +77,8 @@ public class AddBitFieldAction extends CompositeEditorTableAction {
 	public void adjustEnablement() {
 		boolean enabled = true;
 		CompEditorModel editorModel = (CompEditorModel) model;
-		if (editorModel.viewComposite == null || editorModel.isAligned() ||
+		// Union do not support unaligned placement of bitfields
+		if (!(editorModel.viewComposite instanceof Structure) || editorModel.isAligned() ||
 			editorModel.getNumSelectedRows() != 1 || editorModel.isFlexibleArraySelection()) {
 			enabled = false;
 		}
