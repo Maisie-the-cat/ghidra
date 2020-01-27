@@ -1,10 +1,10 @@
 /* ###
- * IP: LGPL 3.0
- * REVIEWED: YES
+ * IP: LGPL 2.1
+ * NOTE: See binutils/include/COPYING
  */
 /* <ctype.h> replacement macros.
 
-   Copyright (C) 2000, 2001 Free Software Foundation, Inc.
+   Copyright (C) 2000-2019 Free Software Foundation, Inc.
    Contributed by Zack Weinberg <zackw@stanford.edu>.
 
 This file is part of the libiberty library.
