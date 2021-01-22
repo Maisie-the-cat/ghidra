@@ -20,6 +20,7 @@ import agent.dbgeng.manager.DbgThread;
 import agent.dbgeng.manager.impl.DbgManagerImpl;
 
 public class DbgThreadSelectCommand extends AbstractDbgCommand<Void> {
+
 	private DbgThread thread;
 
 	/**
