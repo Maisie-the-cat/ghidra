@@ -23,4 +23,6 @@ public interface DbgModelTargetAvailable extends DbgModelTargetObject, TargetAtt
 
 	public long getPid();
 
+	public void setBase(Object value);
+
 }
