@@ -31,7 +31,7 @@ public interface DbgModelTargetConnector
 	}
 
 	@Override
-	public CompletableFuture<Void> select();
+	public CompletableFuture<Void> setActive();
 
 	@Override
 	public TargetParameterMap getParameters();

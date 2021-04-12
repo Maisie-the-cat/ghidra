@@ -55,7 +55,7 @@ public interface JdiModelTargetFocusScope extends JdiModelTargetObject, TargetFo
 			if (cur instanceof JdiModelSelectableObject) {
 				JdiModelSelectableObject sel = (JdiModelSelectableObject) cur;
 				setFocus(sel);
-				return sel.select();
+				return sel.setActive();
 			}
 			cur = cur.getParent();
 		}
