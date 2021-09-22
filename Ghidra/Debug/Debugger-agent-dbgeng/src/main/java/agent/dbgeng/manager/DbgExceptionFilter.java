@@ -15,21 +15,9 @@
  */
 package agent.dbgeng.manager;
 
-public interface DbgExceptionFilter {
-
-	String getName();
-
-	String getCmd();
+public interface DbgExceptionFilter extends DbgEventFilter {
 
 	String getSecondCmd();
 
-	int getExecutionOption();
-
-	void setExecutionOption(int executionOption);
-
-	int getContinueOption();
-
-	void setContinueOption(int continueOption);
-
-	long getExceptionCode();
+	String getExceptionCode();
 }
