@@ -21,6 +21,8 @@ public interface DbgEventFilter {
 
 	String getName();
 
+	String getArg();
+
 	String getCmd();
 
 	int getExecutionOption();
