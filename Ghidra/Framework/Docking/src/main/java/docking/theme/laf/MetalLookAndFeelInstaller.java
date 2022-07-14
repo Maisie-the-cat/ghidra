@@ -26,4 +26,9 @@ public class MetalLookAndFeelInstaller extends LookAndFeelInstaller {
 		UIManager.setLookAndFeel(new MetalLookAndFeel());
 	}
 
+	@Override
+	public boolean isSupportedForCurrentPlatform() {
+		return true;
+	}
+
 }
