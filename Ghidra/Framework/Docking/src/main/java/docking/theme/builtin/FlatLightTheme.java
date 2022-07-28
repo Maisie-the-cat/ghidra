@@ -21,7 +21,7 @@ import ghidra.docking.util.LookAndFeelUtils;
 public class FlatLightTheme extends DiscoverableGTheme {
 
 	public FlatLightTheme() {
-		super("Flat", LookAndFeelUtils.FLAT_LIGHT_LOOK_AND_FEEL);
+		super("Flat Light", LookAndFeelUtils.FLAT_LIGHT_LOOK_AND_FEEL);
 	}
 
 }
