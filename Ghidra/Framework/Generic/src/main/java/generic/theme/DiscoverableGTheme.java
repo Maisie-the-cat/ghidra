@@ -17,6 +17,9 @@ package generic.theme;
 
 import ghidra.util.classfinder.ExtensionPoint;
 
+/**
+ * Abstract base class for built-in {@link GTheme}s.
+ */
 public abstract class DiscoverableGTheme extends GTheme implements ExtensionPoint {
 	static final String CLASS_PREFIX = "Class:";
 
