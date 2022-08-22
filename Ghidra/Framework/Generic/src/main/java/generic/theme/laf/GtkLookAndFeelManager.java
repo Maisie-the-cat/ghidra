@@ -25,10 +25,4 @@ public class GtkLookAndFeelManager extends LookAndFeelManager {
 	public GtkLookAndFeelManager() {
 		super(LafType.GTK);
 	}
-
-	@Override
-	protected LookAndFeelInstaller getLookAndFeelInstaller() {
-		return new GtkLookAndFeelInstaller();
-	}
-
 }
