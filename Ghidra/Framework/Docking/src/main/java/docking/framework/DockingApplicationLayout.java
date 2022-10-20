@@ -72,11 +72,7 @@ public class DockingApplicationLayout extends ApplicationLayout {
 	 * properties.
 	 *
 	 * @param applicationRootDirs list of application root directories which should be
-	<<<<<<< Upstream, based on origin/master
 	 * used to identify modules and resources.  The first entry will be treated as the
-	=======
-	 * used to identify modules and resources.  The first entry will be treated as the 
-	>>>>>>> 4485b75 GP-1981 - Support Tool - initial support tool fixes; updates to module discovery to use the classpath in dev mode for filtering
 	 * installation root.
 	 * @param applicationProperties The properties object that will be read system properties.
 	 * @throws FileNotFoundException if there was a problem getting a user directory.
